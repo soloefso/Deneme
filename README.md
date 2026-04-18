@@ -1,0 +1,2 @@
+# Deneme
+İlk kodlama denemesı
